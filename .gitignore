@@ -1,0 +1,16 @@
+# secrets — never commit
+.env
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# local data
+data/
+*.db
+*.db-journal
+logs/
